@@ -2,6 +2,12 @@
 
 # xernerx
 
+## 5.3.2
+
+### Patch Changes
+
+- Updated @xernerx/stats
+
 ## 5.3.1
 
 ### Patch Changes
